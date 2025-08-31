@@ -1,0 +1,27 @@
+body {
+    animation: mudarCor 5s infinite alternate;
+}
+
+h1 {
+    text-align: center;
+    color: red;
+}
+h2 {
+    text-align: center;
+    font-family: Arial;
+    font-style:oblique;
+}
+img {
+    display: block;
+    margin:auto;
+    border: 5px solid black;
+}
+ @keyframes mudarCor {
+      0% {
+        background-color: rgb(26, 60, 60);
+      }
+
+      100% {
+        background-color: gray;
+      }
+    }
